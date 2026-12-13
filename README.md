@@ -17,7 +17,7 @@
 ![WHO](https://img.shields.io/badge/Source-WHO_GHO-0093D5?labelColor=555555)
 ![SDG 3](https://img.shields.io/badge/SDG_3-Target_3.3-4C9F38?labelColor=555555)
 
-[Summary](#-summary) · [Research questions](#-problem-statement-and-objectives) · [Dataset](#-dataset) · [Methodology](#-methodology) · [Findings](#-findings) · [Recommendations](#-recommendations-for-pawnder) · [How to run](#-how-to-run) · [Team](#-team)
+[Summary](#summary) · [Research questions](#problem-statement-and-objectives) · [Dataset](#dataset) · [Methodology](#methodology) · [Findings](#findings) · [Recommendations](#recommendations-for-pawnder) · [How to run](#how-to-run) · [Team](#team)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 | | |
 |---|---|
-| **Project** | Data Science final project, built on a fork of the 3rd-year app [**Pawnder**](https://github.com/cantos-iloiza/CS414-CS412-PROJECT-CS4102) |
+| **Project** | Data Science final project, integrated into a fork of the 3rd-year app **Pawnder** (the full app is included in this repository) |
 | **Team** | `Iloiza Jhane C. Cantos`, `Justine A. Pagdonsolan`, `Jaesel S. Pontilla` |
 | **Course** | CS 414 & CS 412 · CS-4102 |
 | **Instructor** | [Instructor's name] |
@@ -34,7 +34,7 @@
 
 ---
 
-## 📌 Summary
+## Summary
 
 Pawnder users spot, feed and rescue stray animals, so they are among the people most likely to be bitten. Rabies spreads mainly through dog bites and is almost always fatal once symptoms start, yet it can be prevented.
 
@@ -52,7 +52,7 @@ We studied **reported human rabies deaths in the 10 ASEAN countries from 2010 to
 
 ---
 
-## 🐾 Background: the Pawnder app
+## Background: the Pawnder app
 
 **Pawnder** is a Flutter and Supabase Android app made by the 3rd-year team for IT 331. It lets community members **report stray, injured or trapped animals**, **see nearby reports on a map**, **respond to rescues** and **find pets for adoption**.
 
@@ -60,7 +60,7 @@ Pawnder's users are the people who walk up to stray dogs and cats. The app had n
 
 ---
 
-## ❓ Problem Statement and Objectives
+## Problem Statement and Objectives
 
 **Problem.** Rabies kills people in the Philippines every year, and the people who handle strays face the highest risk. Rabies data exists, but it sits in WHO tables that ordinary users never see.
 
@@ -80,7 +80,7 @@ Pawnder's users are the people who walk up to stray dogs and cats. The app had n
 
 ---
 
-## 🗂 Dataset
+## Dataset
 
 ### Source
 
@@ -113,7 +113,7 @@ License: WHO data under CC BY-NC-SA 4.0. Details: [`data_science/data/raw/readme
 
 ---
 
-## 🔬 Methodology
+## Methodology
 
 ### Pipeline
 
@@ -142,7 +142,7 @@ OWID Chart API --> 1. Collect --> 2. Clean --> 3. Explore (EDA) --> 4. Visualise
 
 ---
 
-## 📊 Findings
+## Findings
 
 Charts are in [`data_science/figures/`](data_science/figures/).
 
@@ -216,7 +216,7 @@ Vietnam is the steadiest relative to its average (standard deviation = 17% of th
 
 ---
 
-## 💡 Recommendations for Pawnder
+## Recommendations for Pawnder
 
 | # | Suggestion | Based on | What it does |
 |---|---|---|---|
@@ -234,7 +234,7 @@ No number on the Insights screen is typed by hand. Every value comes from the sc
 
 ---
 
-## ♻️ Reusing the API and Method
+## Reusing the API and Method
 
 **Request**
 
@@ -257,13 +257,13 @@ Philippines,PHL,2024,425
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 Needs **Python 3** with `pandas`, `numpy` and `matplotlib`.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/PontillaJaesel/Pawnder-Rabies-ASEAN-DataScience.git
+cd Pawnder-Rabies-ASEAN-DataScience
 pip install pandas numpy matplotlib
 
 python data_science/clean_data.py        # 1. download (or use saved copy), keep ASEAN, clean
@@ -275,9 +275,20 @@ To skip the download and use the saved CSVs: `python data_science/clean_data.py 
 
 New results may differ slightly when WHO adds or corrects figures.
 
+### Running the Pawnder app (with the Insights screen)
+
+The full app is included in this repository. Its setup, features and backend are documented in [`PAWNDER_APP.md`](PAWNDER_APP.md).
+
+```bash
+flutter pub get
+flutter run
+```
+
+Open the side drawer and choose **Insights** to see the results of this project inside the app.
+
 ---
 
-## 📄 Output Files and Data Dictionary
+## Output Files and Data Dictionary
 
 **`data_science/data/clean/rabies_deaths_clean.csv`**: one row per country-year (111 rows)
 
@@ -295,7 +306,7 @@ New results may differ slightly when WHO adds or corrects figures.
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - **Reported deaths only.** Many rabies deaths are never reported, so the real numbers are likely higher.
 - **Gaps in the data.** Only 4 of 10 countries have every year; Indonesia has only 6.
@@ -306,29 +317,32 @@ New results may differ slightly when WHO adds or corrects figures.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-<repo-name>/
-├── README.md                     # this documentation
+Pawnder-Rabies-ASEAN-DataScience/
+├── README.md                     # this documentation (data science project)
+├── PAWNDER_APP.md                # the Pawnder app's own documentation
+├── data_science/
+│   ├── clean_data.py             # downloads the WHO data (OWID Chart API) and cleans it for ASEAN
+│   ├── rabies_analysis.py        # shared calculations used by the next two scripts
+│   ├── explore.py                # EDA, findings and charts
+│   ├── export_insights.py        # writes assets/insights.json
+│   ├── data/raw/                 # downloaded CSVs and metadata (also the offline fallback)
+│   ├── data/clean/               # cleaned ASEAN data
+│   └── figures/                  # charts (PNG) and summary_stats.csv
 ├── assets/
 │   ├── logo.png, logo_light.png  # Pawnder logo
-│   └── insights.json             # output read by the Pawnder Insights screen
-└── data_science/
-    ├── clean_data.py             # downloads the WHO data (OWID Chart API) and cleans it for ASEAN
-    ├── rabies_analysis.py        # shared calculations used by the next two scripts
-    ├── explore.py                # EDA, findings and charts
-    ├── export_insights.py        # writes assets/insights.json
-    ├── data/raw/                 # downloaded CSVs and metadata (also the offline fallback)
-    ├── data/clean/               # cleaned ASEAN data
-    └── figures/                  # charts (PNG) and summary_stats.csv
+│   └── insights.json             # output read by the Insights screen
+├── lib/                          # Pawnder app (Flutter), including the Insights screen
+├── android/                      # Android project
+├── supabase/                     # Pawnder backend (database migrations, functions, scripts)
+└── test/                         # app tests
 ```
-
-The full Pawnder app, with the Insights screen, is in the [Pawnder fork](https://github.com/cantos-iloiza/CS414-CS412-PROJECT-CS4102).
 
 ---
 
-## 👥 Team
+## Team
 
 **Group [number]**
 
@@ -340,7 +354,7 @@ The full Pawnder app, with the Insights screen, is in the [Pawnder fork](https:/
 
 ---
 
-## 📚 References
+## References
 
 - Our World in Data. (2026). *Population* [Chart Data API]. Data: HYDE (2023); Gapminder (2022); UN WPP (2024), with major processing by Our World in Data. https://ourworldindata.org/grapher/population
 - Our World in Data. (2026). *Reported deaths from rabies* [Chart Data API]. https://ourworldindata.org/grapher/reported-rabies-deaths
@@ -352,6 +366,6 @@ The full Pawnder app, with the Insights screen, is in the [Pawnder fork](https:/
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Thanks to the 3rd-year **Pawnder** team (Group 2, IT 331) for the app and for coordinating the integration: `Shanea May B. Aniñon`, `Ace Angela P. Banaag` and `Dane Mercy J. Cura`, with their course facilitator Mr. Maurice Oliver Dela Cruz.
