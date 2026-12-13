@@ -30,7 +30,7 @@
 | **Course** | CS 414 & CS 412 · CS-4102 |
 | **Instructor** | Dr. Francis Jesmar P. Montalbo |
 | **Data** | WHO *Reported number of human rabies deaths*, 2010–2024, through the Our World in Data Chart API |
-| **Video** | [Watch the presentation]([video link]) |
+| **Video** | [Watch the presentation here](https://drive.google.com/file/d/1qWjjWeBHT20KFTmyKrdAH1-UW4w3pOHX/view?usp=sharing) |
 | **Original app** | [deynblip/IT331_FinalProject_Pawnder](https://github.com/deynblip/IT331_FinalProject_Pawnder) |
 
 ---
