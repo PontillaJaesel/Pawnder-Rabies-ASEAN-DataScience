@@ -28,7 +28,7 @@
 | **Project** | Data Science final project, integrated into a fork of the 3rd-year app **Pawnder** (the full app is included in this repository) |
 | **Team** | `Iloiza Jhane C. Cantos`, `Justine A. Pagdonsolan`, `Jaesel S. Pontilla` |
 | **Course** | CS 414 & CS 412 · CS-4102 |
-| **Instructor** | [Instructor's name] |
+| **Instructor** | Dr. Francis Jesmar P. Montalbo |
 | **Data** | WHO *Reported number of human rabies deaths*, 2010–2024, through the Our World in Data Chart API |
 | **Video** | [Watch the presentation]([video link]) |
 
