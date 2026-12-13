@@ -344,13 +344,11 @@ Pawnder-Rabies-ASEAN-DataScience/
 
 ## Team
 
-**Group [number]**
-
 - Cantos, Iloiza Jhane C.
 - Pagdonsolan, Justine A.
 - Pontilla, Jaesel S.
 
-**Instructor:** [Instructor's name]
+**Instructor:** Dr. Francis Jesmar P. Montalbo
 
 ---
 
