@@ -23,6 +23,7 @@
 
 ---
 
+| | |
 |---|---|
 | **Project** | Data Science final project, integrated into a fork of the 3rd-year app **Pawnder** (the full app is included in this repository) |
 | **Team** | `Iloiza Jhane C. Cantos`, `Justine A. Pagdonsolan`, `Jaesel S. Pontilla` |
