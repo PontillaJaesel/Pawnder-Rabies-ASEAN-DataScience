@@ -31,7 +31,8 @@
 | **Instructor** | Dr. Francis Jesmar P. Montalbo |
 | **Data** | WHO *Reported number of human rabies deaths*, 2010–2024, through the Our World in Data Chart API |
 | **Video** | [Watch the presentation]([video link]) |
-
+| **Original app** | [deynblip/IT331_FinalProject_Pawnder](https://github.com/deynblip/IT331_FinalProject_Pawnder) |
+| **Our fork** | [cantos-iloiza/CS414-CS412-PROJECT-CS4102](https://github.com/cantos-iloiza/CS414-CS412-PROJECT-CS4102) |
 ---
 
 ## Summary
